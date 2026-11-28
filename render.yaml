@@ -19,5 +19,9 @@ services:
         generateValue: true
       - key: TAVILY_API_KEY
         sync: false
+      - key: WEBAUTHN_RP_ID
+        sync: false
+      - key: WEBAUTHN_ORIGIN
+        sync: false
       - key: DATABASE_PATH
         value: /tmp/sunai.db
